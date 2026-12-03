@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BiciLima - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-bicycle"></i> BiciLima</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Bicicletas</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="index.html#montana">Montaña</a></li>
+              <li><a class="dropdown-item" href="index.html#urbana">Urbana</a></li>
+              <li><a class="dropdown-item" href="index.html#electrica">Eléctrica</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carrusel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-label="Diapositiva 1"></button>
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/banner1.jpg" class="d-block w-100 banner" alt="Bicicleta en la ciudad">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="fw-bold">Pedalea por Lima</h2>
+          <p>Bicicletas para cada camino.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner2.jpg" class="d-block w-100 banner" alt="Ciclistas en el parque">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="fw-bold">Rutas en familia</h2>
+          <p>Disfruta el aire libre con quien más quieres.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner3.jpg" class="d-block w-100 banner" alt="Taller de bicicletas">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="fw-bold">Taller especializado</h2>
+          <p>Mantenimiento y reparación al mejor precio.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <section class="container text-center my-5">
+    <h1 class="text-uppercase fw-bold">BiciLima</h1>
+    <p class="lead">Venta y mantenimiento de bicicletas para toda la familia.</p>
+    <a href="contactos.html" class="btn btn-success me-2"><i class="bi bi-chat-dots"></i> Escríbenos</a>
+    <a href="nosotros.html" class="btn btn-outline-secondary">Conoce nuestra historia</a>
+  </section>
+
+  <section class="container my-5">
+    <h2 class="text-center text-uppercase fw-bold mb-4">Bicicletas destacadas</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4" id="montana">
+        <div class="card h-100 text-center shadow-sm">
+          <img src="img/bici1.jpg" class="card-img-top img-fluid" alt="Bicicleta de montaña">
+          <div class="card-body">
+            <h5 class="card-title text-uppercase fw-bold">Montaña</h5>
+            <p class="card-text">Resistente y cómoda para terrenos difíciles.</p>
+            <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4" id="urbana">
+        <div class="card h-100 text-center shadow-sm">
+          <img src="img/bici2.jpg" class="card-img-top img-fluid" alt="Bicicleta urbana">
+          <div class="card-body">
+            <h5 class="card-title text-uppercase fw-bold">Urbana</h5>
+            <p class="card-text">Ligera y práctica para moverte por la ciudad.</p>
+            <a href="contactos.html" class="btn btn-outline-primary w-100">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4" id="electrica">
+        <div class="card h-100 text-center shadow-sm">
+          <img src="img/bici3.jpg" class="card-img-top img-fluid" alt="Bicicleta eléctrica">
+          <div class="card-body">
+            <h5 class="card-title text-uppercase fw-bold">Eléctrica</h5>
+            <p class="card-text">Llega lejos sin cansarte, con batería de larga duración.</p>
+            <a href="contactos.html" class="btn btn-info w-100">Más información</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pie text-center text-white py-3">
+    <p class="mb-0">BiciLima — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
